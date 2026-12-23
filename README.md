@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Shreya 👋
 
-<!--
-**shreya-builds01/shreya-builds01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Developer | Tech Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a student passionate about technology, programming, and continuous learning.
+
+- 🌱 Currently learning Python.
+- 💻 Exploring Computer Fundamentals.
+- 📚 Improving my programming and problem-solving skills.
+- 🚀 Building my knowledge through practical projects.
+
+### My Goals
+To become a skilled developer and create meaningful projects using technology.
+
+### Currently Learning
+- Python
+- Computer Fundamentals
+- Git & GitHub
+
+---
+⭐ Thanks for visiting my profile!
